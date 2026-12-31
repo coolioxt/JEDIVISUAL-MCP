@@ -2,7 +2,13 @@
 
 JEDIVISUAL 的 Photoshop 本地 MCP 连接器。这个仓库发布经签名验证的版本清单和安装包，供插件按需下载。
 
-**当前版本 2.0.10**　·　[查看发布版本](https://github.com/coolioxt/JEDIVISUAL-MCP/releases/latest)　·　[离线下载](https://github.com/coolioxt/JEDIVISUAL-MCP/releases/download/v2.0.10/JEDIVISUAL-Local-2.0.10.mcpb)
+**当前版本 2.0.11**　·　[查看发布版本](https://github.com/coolioxt/JEDIVISUAL-MCP/releases/latest)　·　[离线下载](https://github.com/coolioxt/JEDIVISUAL-MCP/releases/download/v2.0.11/JEDIVISUAL-Local-2.0.11.mcpb)
+
+## 2.0.11 更新内容
+
+- 同步 JEDIVISUAL 2.0.30 的工具定义。客户端先于 Photoshop 面板启动时，也能识别 Magnific Retouch 的蒙版参数、扩图选项、提示词模型和直传自检。连接后以当前面板提供的工具为准。
+- 使用新版面板时，先用 `list_models` 查看供应商和参数。共享模型用 `options.provider=magnific`，蒙版精修用 `masked_edit` 的 `provider=magnific`。生成任务用原任务号查询 `generation_status`。智能分层返回 `project_warning` 时，请核对 Magnific 项目，不要重复生成。
+- 面板 2.0.30 支持在「设置 → API 密钥 → Magnific → 结果保存到」选择项目或文件夹。输入素材与结果使用同一位置，共享成员可能有权查看。账号授权和上传由 Photoshop 面板处理。连接器保留 43 项基础工具和 122 项可选扩展，兼容 2.0.16 及以上的 2.0 系列面板。
 
 ## 在 Photoshop 中使用
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.0.10",
+  "version": "2.0.11",
   "minimumPanel": "2.0.16",
-  "size": 241581,
-  "sha256": "938194a91f67cc153e3c86c04ee8d442522a85b5a8ab266104bb22b496e341ed",
-  "signature": "afaac573952943071350dc0a5edc4fef8bb9e68361159f1c55a59a1bc2222a55116deebeaacb1e1e75fcfaab2f77e357413b711df46df9e00255b9e7b0c58202"
+  "size": 241897,
+  "sha256": "833f4ae33c2195a0b3b87d7ec5c6fee2ea12eb12717905f77b2d4fefa413cb4b",
+  "signature": "eb232a4ac727bdc00d4c19cb3ba2642b1af09fad4e61246f4c2e62f8b1cacb160dc2f5e467ca81b944fa1f0b4f732ea3b18c5b02e1cfe726326a75d1344d3300"
 }
